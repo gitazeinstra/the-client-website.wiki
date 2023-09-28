@@ -1,3 +1,9 @@
+# Eerste schetsen
+De bedoeling is om één pagina te maken waar de eindgebruiker alle informatie kan vinden. Hier begon ik een met te verkennen hoe dat er uit zou kunnen zien. Ik heb nagedacht over hoe zo'n pagina er uit zou komen te zien als je er door heen scrolt en gekeken hoe ik de home page kan inrichten. Ik ben uiteindelijk voor de home page met twee buttons gegaan. Eerst dacht ik na over alleen een contact button maar het leek mij ook heel handig om één met meer info te hebben, zodat de gebruiker weet dat er nog meer informatie te vinden is. 
+
+![Schetsen b-RAIN 1](https://github.com/gitazeinstra/the-client-website/assets/40466580/39350a20-bc3f-4366-9abf-2e021e838f49)
+![Schetsen b-RAIN 2](https://github.com/gitazeinstra/the-client-website/assets/40466580/0a1a3811-ef8c-404d-a5ca-09d7b20efa21)
+
 # Wireframe
 
 # Breakdown
