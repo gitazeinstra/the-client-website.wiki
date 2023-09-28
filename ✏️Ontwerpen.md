@@ -6,6 +6,14 @@ De bedoeling is om één pagina te maken waar de eindgebruiker alle informatie k
 
 # Wireframe
 
+### Lo-fi 
+Om een idee te krijgen welke interacties de website moet krijgen heb ik een lo-fi wireframe geschetst. 
+
+![lo-fi wireframe b-RAIN 1](https://github.com/gitazeinstra/the-client-website/assets/40466580/0317c91e-0ab3-4130-9733-735ea07ee2de)
+![lo-fi wireframe b-RAIN 2](https://github.com/gitazeinstra/the-client-website/assets/40466580/807ace0d-b438-41ea-96a9-d22659ce20c7)
+
+### Hi-Fi 
+
 # Breakdown
 Tijdens het maken van de breakdown schets heb ik zoveel mogelijk geprobeerd om semantische code te gebruiken.
 
