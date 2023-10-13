@@ -6,7 +6,7 @@
 [🧪 Testen](https://github.com/gitazeinstra/the-client-website/wiki/%F0%9F%A7%AA-Testen)\
 [💬 Sprint review](https://github.com/gitazeinstra/the-client-website/wiki/%F0%9F%92%AC-Sprint-review)
 
-**Link naar de layouts**\
+**Link naar de website**\
 [🔗gitazeinstra.github.io/the-client-website/](https://gitazeinstra.github.io/the-client-website/)
 
 
